@@ -1,0 +1,20 @@
+{
+  "questionCount": 388,
+  "chapterCounts": {
+    "chapter-01": 91,
+    "chapter-02": 172,
+    "chapter-03": 82,
+    "chapter-04": 43
+  },
+  "updatedQuestionCount": 0,
+  "answerChangedQuestionCount": 0,
+  "addedQuestionCount": 0,
+  "removedQuestionCount": 0,
+  "unmatchedQuestionCount": 0,
+  "updatedQuestions": [],
+  "answerChangedQuestions": [],
+  "addedQuestions": [],
+  "removedQuestions": [],
+  "unmatchedQuestions": [],
+  "questionBankVersion": "f705e8d297e47868e4b52bf3f9bee525ccf222a239287c178d279fe270895efc"
+}
